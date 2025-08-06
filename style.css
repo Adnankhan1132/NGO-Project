@@ -1,0 +1,10 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  
+  .hero {
+    background-image: url('images/ngo.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+  }
